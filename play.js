@@ -15,8 +15,10 @@ const imgs = document.querySelectorAll(".shh");
 
 const FILE_PATH = "E:/projects/bad apple me"; 
 
-setInterval(play_video, FRAME_INTERVAL);
+const audio = document.getElementById('myAudio');
+audio.play();
 
+setInterval(play_video, FRAME_INTERVAL);
 function update_frame()
 {
     for(let j = 0; j < VID_Y; ++j)
