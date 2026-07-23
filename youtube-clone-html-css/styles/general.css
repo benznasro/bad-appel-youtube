@@ -1,0 +1,25 @@
+p {
+    font-family: Roboto, Arial;
+    margin-top: 0;
+    margin-bottom: 0;
+    color: #f1f1f1; /* لون النص أبيض مائل للرمادي الفاتح عشان ما يجهد العين */
+}
+
+body {
+    font-family: Roboto, Arial;
+    margin: 0;
+    padding-top: 80px;
+    padding-left: 96px;
+    padding-right: 24px;
+    background-color: #0f0f0f; /* خلفية يوتيوب الداكنة الأساسية */
+    color: #ffffff; /* لون النصوص العامة أبيض */
+}
+
+@media (min-width: 1200.1px) {
+    /* Either use margin-left or padding-left. Effects of
+    both are same. */
+    body {
+        margin-left: 168px;
+        /* padding-left: 280px; */
+    } 
+}

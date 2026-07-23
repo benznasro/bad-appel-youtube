@@ -1,0 +1,143 @@
+.video-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 16px;
+    row-gap: 20px;
+}
+
+@media (max-width: 750px){
+    .video-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (min-width: 751px) and (max-width: 999px) {
+    .video-grid {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+@media (min-width: 1000px) {
+    .video-grid {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+    .video-title {
+        font-size: 16px;
+        line-height: 24px;
+    }
+    .video-stats,
+    .video-author {
+        font-size: 14px;
+    }
+}
+
+.thumbnail {
+    width: 100%;
+}
+
+.thumbnail-row {
+    margin-bottom: 8px;
+    position: relative;
+}
+
+.video-time {
+    font-size: 12px;
+    font-weight: 500;
+    padding: 3px 4px;
+    border-radius: 4px;
+    background-color: rgba(0, 0, 0, 0.8); /* خلفية سوداء شفافة ناعمة */
+    color: #ffffff; /* لون وقت الفيديو أبيض ناصع */
+    position: absolute;
+    bottom: 10px;
+    right: 8px;
+}
+
+.video-info-grid {
+    display: grid;
+    grid-template-columns: 50px 1fr;
+}
+
+.profile-picture {
+    width: 36px;
+    border-radius: 50px;
+}
+
+.video-title-link,
+.channel-link {
+    text-decoration: none;
+    color: #f1f1f1; /* تغير لون روابط العناوين والقنوات للأبيض */
+}
+
+.video-title {
+    margin-top: 0;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+    margin-bottom: 10px;
+    color: #f1f1f1; /* لون عنوان الفيديو أبيض فاتح */
+}
+
+.video-author,
+.video-stats {
+    font-size: 12px;
+    color: #aaa; /* تغير لون اسم القناة والإحصائيات لرمادي فاتح ممتاز للعين */
+}
+
+.video-author {
+    margin-bottom: 4px;
+}
+
+.thumbnail:hover,
+.profile-picture:hover,
+.video-title:hover,
+.video-author:hover {
+    cursor: pointer;
+}
+
+.profile-picture-container {
+    position: relative;
+    display: inline-block;
+}
+
+.profile-picture-container:hover .channel-tooltip {
+    opacity: 1;
+}
+
+.channel-tooltip {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background-color: #212121; /* خلفية الـ Tooltip سوداء رمادية داكنة */
+    width: 200px;
+    padding: 12px 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5); /* ظلال أعمق تناسب الثيم الداكن */
+    border-radius: 6px;
+    border: 1px solid #383838; /* حدود خفيفة لتحديد المربع */
+    position: absolute;
+    top: 50px;
+    z-index: 300;
+    opacity: 0;
+    transition: opacity 0.15s;
+    pointer-events: none;   
+}
+
+.channel-tooltip-picture {
+    width: 50px;
+    height: 50px;
+    border-radius: 50px;
+    margin-right: 8px;
+}
+
+.channel-tooltip-name {
+    font-family: Roboto, Arial;
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 4px;
+    color: #ffffff; /* اسم القناة داخل الـ Tooltip أبيض */
+}
+
+.channel-tooltip-stats {
+    font-family: Roboto, Arial;
+    color: #aaa; /* عدد المشتركين رمادي فاتح */
+    font-size: 14px;
+}

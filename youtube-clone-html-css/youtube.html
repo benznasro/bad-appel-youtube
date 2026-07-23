@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Youtube.com Clone
+        </title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="styles/general.css">
+        <link rel="stylesheet" href="styles/header.css">
+        <link rel="stylesheet" href="styles/video.css">
+        <link rel="stylesheet" href="styles/sidebar.css">
+    </head>
+    <body>
+        <header class="header">
+            <div class="left-section">
+                <img class="hamburger-logo" src="icons/hamburger-menu.svg">
+                <img class="youtube-logo" src="icons/youtube-logo.svg">
+            </div>
+            <div class="middle-section">
+                <input class="search-bar" type="text" placeholder="Search">
+                <button class="search-button">
+                    <img class="search-icon" src="icons/search.svg">
+                    <div class="tooltip">Search</div>
+                </button>
+                <button class="voice-search-button">
+                    <img class="voice-search-icon" src="icons/voice-search-icon.svg">
+                    <div class="tooltip">Search with your voice</div>
+                </button>
+            </div>
+            <div class="right-section">
+                <div class="upload-icon-container">
+                    <img class="upload-icon" src="icons/upload.svg">
+                    <div class="tooltip">Create</div>
+                </div>
+                <div class="youtube-apps-icon-container">
+                    <img class="youtube-apps-icon" src="icons/youtube-apps.svg">
+                    <div class="tooltip">Youtube apps</div>
+                </div>
+                <div class="notifications-icon-container">
+                    <img class="notifications-icon" src="icons/notifications.svg">
+                    <div class="notifications-count">3</div>
+                    <div class="tooltip">Notifications</div>
+                </div>
+                <img class="current-user-picture-icon" src="channel-pictures/my-channel.jpg">
+            </div>
+        </header>
+        <nav class="sidebar">
+            <div class="sidebar-link">
+                <img src="icons/home.svg">
+                <div>Home</div>
+            </div>
+            <div class="sidebar-link">
+                <img src="icons/explore.svg">
+                <div>Explore</div>
+            </div>
+            <div class="sidebar-link">
+                <img src="icons/subscriptions.svg">
+                <div>Subscriptions</div>
+            </div>
+            <div class="sidebar-link">
+                <img src="icons/originals.svg">
+                <div>Originals</div>
+            </div>
+            <div class="sidebar-link">
+                <img src="icons/youtube-music.svg">
+                <div>Youtube Music</div>
+            </div>
+            <div class="sidebar-link">
+                <img src="icons/library.svg">
+                <div>Library</div>
+            </div>
+        </nav>
+        <main>
+            <section class="video-grid">
+                <div class="video-preview">
+                    <div class="thumbnail-row">
+                        <a href="https://www.youtube.com/watch?v=n2RNcPRtAiY" target="_blank" class="video-title-link">
+                            <img class="thumbnail shh" src="thumbnails/thumbnail-1.webp">
+                        </a>
+                        <div class="video-time">14:20</div>
+                    </div>
+                    <div class="video-info-grid">
+                        <div class="channel-picture">   
+                            <div class="profile-picture-container">
+                                <a href="https://www.youtube.com/c/mkbhd" target="_blank" class="channel-link">
+                                    <img class="profile-picture shh" src="channel-pictures/channel-1.jpeg">
+                                </a>
+                                <div class="channel-tooltip">
+                                    <img class="channel-tooltip-picture" src="channel-pictures/channel-1.jpeg">
+                                    <div class="channel-info-tooltip">
+                                        <p class="channel-tooltip-name">lauri Uchiha</p>
+                                        <p class="channel-tooltip-stats">16.6M subscribers</p>
+                                    </div>
+                                </div>
+                            </div>                                                                                  
+                        </div>
+                        <div class="video-info">
+                            <a href="https://www.youtube.com/watch?v=n2RNcPRtAiY" target="_blank" class="video-title-link">
+                                <p class="video-title">Nightcore Call the doctor</p>
+                            </a>
+                            <div class="tooltip-hover">
+                                <a href="https://www.youtube.com/c/mkbhd" target="_blank" class="channel-link">
+                                    <p class="video-author">lauri Uchiha</p>
+                                </a>                            
+                                <p class="video-stats">6.5M views &#183; 11 years ago</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="video-preview">
+                    <div class="thumbnail-row">
+                        <a href="https://www.youtube.com/watch?v=mP0RAo9SKZk" target="_blank" class="video-title-link">
+                            <img class="thumbnail shh" src="thumbnails/thumbnail-2.webp">
+                        </a>                        
+                        <div class="video-time">8:22</div>
+                    </div>
+                    <div class="video-info-grid">
+                        <div class="channel-picture">
+                            <div class="profile-picture-container">
+                                <a href="https://www.youtube.com/c/markiplier" target="_blank" class="channel-link">
+                                    <img class="profile-picture shh" src="channel-pictures/channel-2.jpeg">
+                                </a>
+                                <div class="channel-tooltip">
+                                    <img class="channel-tooltip-picture" src="channel-pictures/channel-2.jpeg">
+                                    <div class="channel-info-tooltip">
+                                        <p class="channel-tooltip-name">Markiplier</p>
+                                        <p class="channel-tooltip-stats">34.3M subscribers</p>
+                                    </div>
+                                </div>         
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <a href="https://www.youtube.com/watch?v=mP0RAo9SKZk" target="_blank" class="video-title-link">
+                                <p class="video-title">Lagtrain (ラグトレイン) - Hand Remake (+ Comparison)</p>
+                            </a>
+                            <a href="https://www.youtube.com/c/markiplier" target="_blank" class="channel-link">
+                                <p class="video-author">wii oui</p>
+                            </a>                            
+                            <p class="video-stats">797K views &#183; 4 years ago</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="video-preview">
+                    <div class="thumbnail-row">
+                        <a href="https://www.youtube.com/watch?v=FgjPQQeTh1w" target="_blank" class="video-title-link">
+                            <img class="thumbnail shh" src="thumbnails/thumbnail-3.webp">
+                        </a>                        
+                        <div class="video-time">9:13</div>
+                    </div>
+                    <div class="video-info-grid">
+                        <div class="channel-picture">
+                            <div class="profile-picture-container">
+                                <a href="https://www.youtube.com/user/SSSniperWolf" target="_blank" class="channel-link">
+                                    <img class="profile-picture shh" src="channel-pictures/channel-3.jpeg">
+                                </a>
+                                <div class="channel-tooltip">
+                                    <img class="channel-tooltip-picture" src="channel-pictures/channel-3.jpeg">
+                                    <div class="channel-info-tooltip">
+                                        <p class="channel-tooltip-name">SSSniperWolf</p>
+                                        <p class="channel-tooltip-stats">33.2M subscribers</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <a href="https://www.youtube.com/watch?v=FgjPQQeTh1w" target="_blank" class="video-title-link">
+                                <p class="video-title">Paradisio - Bailando</p>
+                            </a>
+                            <a href="https://www.youtube.com/user/SSSniperWolf" target="_blank" class="channel-link">
+                                <p class="video-author">TheNotFunnyDay</p>
+                            </a>                            
+                            <p class="video-stats">5M views &#183; 2 years ago</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="video-preview">
+                    <div class="thumbnail-row">
+                        <a href="https://www.youtube.com/watch?v=094y1Z2wpJg" target="_blank" class="video-title-link">
+                            <img class="thumbnail shh" src="thumbnails/thumbnail-4.webp">
+                        </a>                        
+                        <div class="video-time">22:09</div>
+                    </div>
+                    <div class="video-info-grid">
+                        <div class="channel-picture">
+                            <div class="profile-picture-container">
+                                <a href="https://www.youtube.com/c/veritasium" target="_blank" class="channel-link">
+                                    <img class="profile-picture shh" src="channel-pictures/channel-4.jpeg">
+                                </a>
+                                <div class="channel-tooltip">
+                                    <img class="channel-tooltip-picture" src="channel-pictures/channel-4.jpeg">
+                                    <div class="channel-info-tooltip">
+                                        <p class="channel-tooltip-name">Veritasium</p>
+                                        <p class="channel-tooltip-stats">13.3M subscribers</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <a href="https://www.youtube.com/watch?v=094y1Z2wpJg" target="_blank" class="video-title-link">
+                                <p class="video-title">“It's not like I like you!” | JSHK Animatic/p>
+                            </a>
+                            <a href="https://www.youtube.com/c/veritasium" target="_blank" class="channel-link">
+                                <p class="video-author">Ayanime</p>
+                            </a>                            
+                            <p class="video-stats">4.3M views &#183; 5 years ago</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="video-preview">
+                    <div class="thumbnail-row">
+                        <a href="https://www.youtube.com/watch?v=86CQq3pKSUw" target="_blank" class="video-title-link">
+                            <img class="thumbnail shh" src="thumbnails/thumbnail-5.webp">
+                        </a>                        
+                        <div class="video-time">11:17</div>
+                    </div>
+                    <div class="video-info-grid">
+                        <div class="channel-picture">
+                            <div class="profile-picture-container">
+                                <a href="https://www.youtube.com/c/CSDojo" target="_blank" class="channel-link">
+                                    <img class="profile-picture shh" src="channel-pictures/channel-5.jpeg">
+                                </a>
+                                <div class="channel-tooltip">
+                                    <img class="channel-tooltip-picture" src="channel-pictures/channel-5.jpeg">
+                                    <div class="channel-info-tooltip">
+                                        <p class="channel-tooltip-name">CS Dojo</p>
+                                        <p class="channel-tooltip-stats">1.89M subscribers</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <a href="https://www.youtube.com/watch?v=86CQq3pKSUw" target="_blank" class="video-title-link">
+                                <p class="video-title">恋愛サーキュレーションを踊ってみた [Renai Circulation dance by Aikawa Kozue]</p>
+                            </a>
+                            <a href="https://www.youtube.com/c/CSDojo" target="_blank" class="channel-link">
+                                <p class="video-author">Ricket Zorkxa</p>
+                            </a>                            
+                            <p class="video-stats">1M views &#183; 15 years ago</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="video-preview">
+                    <div class="thumbnail-row">
+                        <a href="https://www.youtube.com/watch?v=yXWw0_UfSFg" target="_blank" class="video-title-link">
+                            <img class="thumbnail shh" src="thumbnails/thumbnail-6.webp">
+                        </a>                        
+                        <div class="video-time">19:59</div>
+                    </div>
+                    <div class="video-info-grid">
+                        <div class="channel-picture">
+                            <div class="profile-picture-container">
+                                <a href="https://www.youtube.com/channel/UCX6OQ3DkcsbYNE6H8uQQuVA" target="_blank" class="channel-link">
+                                    <img class="profile-picture shh" src="channel-pictures/channel-6.jpeg">
+                                </a>
+                                <div class="channel-tooltip">
+                                    <img class="channel-tooltip-picture" src="channel-pictures/channel-6.jpeg">
+                                    <div class="channel-info-tooltip">
+                                        <p class="channel-tooltip-name">MrBeast</p>
+                                        <p class="channel-tooltip-stats">129M subscribers</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <a href="https://www.youtube.com/watch?v=yXWw0_UfSFg" target="_blank" class="video-title-link">
+                                <p class="video-title">Mr Scruff- Kalimba (Ninja Tuna)</p>
+                            </a>
+                            <a href="https://www.youtube.com/channel/UCX6OQ3DkcsbYNE6H8uQQuVA" target="_blank" class="channel-link">
+                                <p class="video-author">Calum White</p>
+                            </a>                            
+                            <p class="video-stats">5.3M views &#183; 15 years ago</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="video-preview">
+                    <div class="thumbnail-row">
+                        <a href="https://www.youtube.com/watch?v=fNVa1qMbF9Y" target="_blank" class="video-title-link">
+                            <img class="thumbnail shh" src="thumbnails/thumbnail-7.webp">
+                        </a>                        
+                        <div class="video-time">10:13</div>
+                    </div>
+                    <div class="video-info-grid">
+                        <div class="channel-picture">
+                            <div class="profile-picture-container">
+                                <a href="https://www.youtube.com/channel/UCP5tjEmvPItGyLhmjdwP7Ww" target="_blank" class="channel-link">
+                                    <img class="profile-picture shh" src="channel-pictures/channel-7.jpeg">
+                                </a>
+                                <div class="channel-tooltip">
+                                    <img class="channel-tooltip-picture" src="channel-pictures/channel-7.jpeg">
+                                    <div class="channel-info-tooltip">
+                                        <p class="channel-tooltip-name">RealLifeLore</p>
+                                        <p class="channel-tooltip-stats">6.56M subscribers</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <a href="https://www.youtube.com/watch?v=fNVa1qMbF9Y" target="_blank" class="video-title-link">
+                                <p class="video-title">【Doki Doki Literature Club Song】 Doki Doki Forever (by OR3O ft. rachie, Chi-chi, Kathy-chan★)</p>
+                            </a>
+                            <a href="https://www.youtube.com/channel/UCP5tjEmvPItGyLhmjdwP7Ww" target="_blank" class="channel-link">
+                                <p class="video-author">OR3O</p>
+                            </a>                            
+                            <p class="video-stats">17M views &#183; 3 year ago</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="video-preview">
+                    <div class="thumbnail-row">
+                        <a href="https://www.youtube.com/watch?v=lFm4EM1juls" target="_blank" class="video-title-link">
+                            <img class="thumbnail shh" src="thumbnails/thumbnail-8.webp">
+                        </a>                        
+                        <div class="video-time">7:12</div>
+                    </div>
+                    <div class="video-info-grid">
+                        <div class="channel-picture">
+                            <div class="profile-picture-container">
+                                <a href="https://www.youtube.com/channel/UCHAK6CyegY22Zj2GWrcaIxg" target="_blank" class="channel-link">
+                                    <img class="profile-picture shh" src="channel-pictures/channel-8.jpeg">
+                                </a>
+                                <div class="channel-tooltip">
+                                    <img class="channel-tooltip-picture" src="channel-pictures/channel-8.jpeg">
+                                    <div class="channel-info-tooltip">
+                                        <p class="channel-tooltip-name">Tech Vision</p>
+                                        <p class="channel-tooltip-stats">798K subscribers</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <a href="https://www.youtube.com/watch?v=lFm4EM1juls" target="_blank" class="video-title-link">
+                                <p class="video-title">Go Kitty Go !</p>
+                            </a>
+                            <a href="https://www.youtube.com/channel/UCHAK6CyegY22Zj2GWrcaIxg" target="_blank" class="channel-link">
+                                <p class="video-author">
+jai castellanos</p>
+                            </a>
+                            <p class="video-stats">7.4M views &#183; 17 years ago</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="video-preview">
+                    <div class="thumbnail-row">
+                        <a href="https://www.youtube.com/watch?v=ixmxOlcrlUc" target="_blank" class="video-title-link">
+                            <img class="thumbnail shh" src="thumbnails/thumbnail-9.webp">
+                        </a>                        
+                        <div class="video-time">13:17</div>
+                    </div>
+                    <div class="video-info-grid">
+                        <div class="channel-picture">
+                            <div class="profile-picture-container">
+                                <a href="https://www.youtube.com/c/OFFICIALTHENXSTUDIOS" target="_blank" class="channel-link">
+                                    <img class="profile-picture shh" src="channel-pictures/channel-9.jpeg">
+                                </a>
+                                <div class="channel-tooltip">
+                                    <img class="channel-tooltip-picture" src="channel-pictures/channel-9.jpeg">
+                                    <div class="channel-info-tooltip">
+                                        <p class="channel-tooltip-name">ThenX</p>
+                                        <p class="channel-tooltip-stats">7.56M subscribers</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <a href="https://www.youtube.com/watch?v=ixmxOlcrlUc" target="_blank" class="video-title-link">
+                                <p class="video-title">Twotime MEME [TBHK]</p>
+                            </a>
+                            <a href="https://www.youtube.com/c/OFFICIALTHENXSTUDIOS" target="_blank" class="channel-link">
+                                <p class="video-author">Prisile</p>
+                            </a>
+                            <p class="video-stats">1.7M views &#183; 4 year ago</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="video-preview">
+                    <div class="thumbnail-row">
+                        <a href="https://www.youtube.com/watch?v=R2vXbFp5C9o" target="_blank" class="video-title-link">
+                            <img class="thumbnail shh" src="thumbnails/thumbnail-10.webp">
+                        </a>                        
+                        <div class="video-time">7:53</div>
+                    </div>
+                    <div class="video-info-grid">
+                        <div class="channel-picture">
+                            <div class="profile-picture-container">
+                                <a href="https://www.youtube.com/user/businessinsider" target="_blank" class="channel-link">
+                                    <img class="profile-picture shh" src="channel-pictures/channel-10.jpeg">
+                                </a>
+                                <div class="channel-tooltip">
+                                    <img class="channel-tooltip-picture" src="channel-pictures/channel-10.jpeg">
+                                    <div class="channel-info-tooltip">
+                                        <p class="channel-tooltip-name">Business Insider</p>
+                                        <p class="channel-tooltip-stats">7.36M subscribers</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <a href="https://www.youtube.com/watch?v=R2vXbFp5C9o" target="_blank" class="video-title-link">
+                                <p class="video-title">pretty please..</p>
+                            </a>
+                            <a href="https://www.youtube.com/user/businessinsider" target="_blank" class="channel-link">
+                                <p class="video-author">ghost at the gate</p>
+                            </a>                            
+                            <p class="video-stats">590K views &#183; 19 years ago</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="video-preview">
+                    <div class="thumbnail-row">
+                        <a href="https://www.youtube.com/watch?v=0nZuYyXET3s" target="_blank" class="video-title-link">
+                            <img class="thumbnail shh" src="thumbnails/thumbnail-11.webp">
+                        </a>                    
+                        <div class="video-time">4:10</div>
+                    </div>
+                    <div class="video-info-grid">
+                        <div class="channel-picture">
+                            <div class="profile-picture-container">
+                                <a href="https://www.youtube.com/c/Destinationtips" target="_blank" class="channel-link">
+                                    <img class="profile-picture shh" src="channel-pictures/channel-11.jpeg">
+                                </a>
+                                <div class="channel-tooltip">
+                                    <img class="channel-tooltip-picture" src="channel-pictures/channel-11.jpeg">
+                                    <div class="channel-info-tooltip">
+                                        <p class="channel-tooltip-name">Destination Tips</p>
+                                        <p class="channel-tooltip-stats">279K subscribers</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <a href="https://www.youtube.com/watch?v=0nZuYyXET3s" target="_blank" class="video-title-link">
+                                <p class="video-title">bad apple but it keeps changing like my attention span</p>
+                            </a>
+                            <a href="https://www.youtube.com/c/Destinationtips" target="_blank" class="channel-link">
+                                <p class="video-author">freddiemt</p>
+                            </a>                            
+                            <p class="video-stats">430K views &#183; 8 months ago</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="video-preview">
+                    <div class="thumbnail-row">
+                        <a href="https://www.youtube.com/watch?v=9iMGFqMmUFs" target="_blank" class="video-title-link">
+                            <img class="thumbnail shh" src="thumbnails/thumbnail-12.webp">
+                        </a>                        
+                        <div class="video-time">4:51</div>
+                    </div>
+                    <div class="video-info-grid">
+                        <div class="channel-picture">
+                            <div class="profile-picture-container">
+                                <a href="https://www.youtube.com/teded" target="_blank" class="channel-link">
+                                    <img class="profile-picture shh" src="channel-pictures/channel-12.jpeg">
+                                </a>
+                                <div class="channel-tooltip">
+                                    <img class="channel-tooltip-picture" src="channel-pictures/channel-12.jpeg">
+                                    <div class="channel-info-tooltip">
+                                        <p class="channel-tooltip-name">TED-Ed</p>
+                                        <p class="channel-tooltip-stats">18.1M subscribers</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <a href="https://www.youtube.com/watch?v=9iMGFqMmUFs" target="_blank" class="video-title-link">
+                                <p class="video-title">Caramell Dance - Saudi version</p>
+                            </a>                        
+                            <a href="https://www.youtube.com/teded" target="_blank" class="channel-link">
+                                <p class="video-author">hsd4500</p>
+                            </a>                            
+                            <p class="video-stats">907K views &#183; 16 years ago</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </body>
+</html>
