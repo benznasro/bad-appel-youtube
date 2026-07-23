@@ -7,10 +7,10 @@
     top: 0;
     left: 0;
     right: 0;
-    background-color: #0f0f0f; /* خلفية الهيدر سوداء داكنة */
+    background-color: #0f0f0f; 
     border-bottom-width: 1px;
     border-bottom-style: solid;
-    border-bottom-color: #272727; /* لون الحدود السفلية داكن */
+    border-bottom-color: #272727; 
     z-index: 100;
 }
 
@@ -23,7 +23,6 @@
     height: 24px;
     margin-right: 24px;
     margin-left: 24px;
-    /* لو الأيقونة SVG سوداء، السطر التالي يحولها للون الأبيض تلقائياً */
     filter: invert(1); 
 }
 
@@ -57,23 +56,22 @@
     height: 36px;
     padding-left: 10px;
     font-size: 16px;
-    border: 1px solid #303030; /* حدود حقل البحث */
+    border: 1px solid #303030;
     border-radius: 2px;
     box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.5);
     width: 0;
-    background-color: #121212; /* خلفية حقل النص داكنة */
-    color: #ffffff; /* لون النص أثناء الكتابة أبيض */
-}
+    background-color: #121212; 
+    color: #ffffff; 
 
 .search-bar::placeholder {
     font-size: 16px;
-    color: #aaa; /* لون النص التوضيحي (Placeholder) رمادي فاتح */
+    color: #aaa; 
 }
 
 .search-button {
     height: 40px;
     width: 60px;
-    background-color: #222222; /* زر البحث رمادي داكن */
+    background-color: #222222; 
     border-width: 1px;
     border-style: solid;
     border-color: #303030;
@@ -98,7 +96,7 @@
 
 .search-icon {
     height: 25px;
-    filter: invert(1); /* تحويل أيقونة البحث للون الأبيض */
+    filter: invert(1); 
 }
 
 .search-button .tooltip,
@@ -107,7 +105,7 @@
 .youtube-apps-icon-container .tooltip,
 .notifications-icon-container .tooltip{
     position: absolute;
-    background-color: #606060; /* خلفية الـ Tooltip داكنة */
+    background-color: #606060; 
     color: #ffffff;
     padding-top: 4px;
     padding-bottom: 4px;
@@ -135,7 +133,7 @@
     width: 40px;
     border-radius: 20px;
     border: none;
-    background-color: #222222; /* زر البحث الصوتي داكن */
+    background-color: #222222; 
 }
 
 .voice-search-button:hover {
@@ -144,7 +142,7 @@
 
 .voice-search-icon {
     height: 24px;
-    filter: invert(1); /* تحويل أيقونة المايك للأبيض */
+    filter: invert(1); 
 }
 
 .right-section {
@@ -158,12 +156,11 @@
 
 .upload-icon {
     height: 24px;
-    filter: invert(1); /* تحويل أيقونة الرفع للأبيض */
-}
+    filter: invert(1); 
 
 .youtube-apps-icon {
     height: 24px;
-    filter: invert(1); /* تحويل أيقونة التطبيقات للأبيض */
+    filter: invert(1); 
 }
 
 .notifications-icon-container {
@@ -172,7 +169,7 @@
 
 .notifications-icon {
     height: 24px;
-    filter: invert(1); /* تحويل أيقونة الإشعارات للأبيض */
+    filter: invert(1); 
 }
 
 .notifications-count {
@@ -180,7 +177,7 @@
     right: -5px;
     top: -2px;
     border-radius: 10px;
-    background-color: #cc0000; /* لون أحمر زاهي للإشعارات في الوضع الداكن */
+    background-color: #cc0000; 
     color: white;
     font-size: 11px;
     padding-left: 5px;
